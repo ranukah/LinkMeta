@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Link preview · LinkMeta</title>
+  <link rel="stylesheet" href="preview.css">
+  <script src="preview.js" type="module"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">LinkMeta</p>
+      <h1>Link preview</h1>
+      <p>Generate a preview card for a public web page.</p>
+    </header>
+
+    <div class="workspace">
+      <form id="preview-form">
+        <label for="page-url">Page URL</label>
+        <input id="page-url" type="url" placeholder="https://example.com" required>
+
+        <label for="api-key">API key</label>
+        <input id="api-key" type="password" autocomplete="off" spellcheck="false" required>
+
+        <button type="submit">Generate preview</button>
+        <p id="status" role="status"></p>
+      </form>
+
+      <section aria-labelledby="result-heading">
+        <h2 id="result-heading">Sample preview</h2>
+        <article class="card">
+          <img id="preview-image" src="aurora.jpg" alt="Space station solar panels above a green aurora along Earth’s horizon" referrerpolicy="no-referrer">
+          <div class="card-body">
+            <a id="preview-source" href="https://science.nasa.gov/earth/earth-observatory/lights-on-and-over-the-southern-horizon-90507/">science.nasa.gov</a>
+            <h3 id="preview-title">Lights On and Over the Southern Horizon</h3>
+            <p id="preview-description">The southern lights, photographed from the International Space Station as it passed over the Southern Ocean.</p>
+          </div>
+        </article>
+        <p id="sample-credit" class="credit">Image credit <a href="https://images.nasa.gov/details/iss052e004998">NASA Johnson Space Center</a></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
